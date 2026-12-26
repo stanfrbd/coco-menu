@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:780px;background:#fcf8ee;color:#15362e;font:16px/1.53 system-ui,sans-serif;padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+button,a{color:inherit;cursor:pointer}
+button{background:none;border:0;font:inherit;min-width:44px;min-height:44px}
+header,nav,.top,.langs{display:flex;align-items:center;justify-content:space-between}
+header,nav{background:#15362e;color:#fff9eb;z-index:2;padding:6px 14px}
+header{position:sticky;top:0;font:bold 22px Georgia}
+header i{color:#e6bc82;font-weight:400}
+.langs{font:700 13px system-ui}
+[aria-pressed=true]{color:#15362e;background:#f6d69d;border-radius:25px;min-height:34px}
+figure{margin:0;background-size:cover;background-position:center;min-height:235px;display:flex;justify-content:flex-end;flex-direction:column;padding:24px;color:white}
+h1,h2{font:normal clamp(34px,6vw,48px)/1.08 Georgia;margin:9px 0}
+small,summary{font-size:13px;font-weight:600}
+figure small:first-child{letter-spacing:2px;color:#ffddab}
+section,footer{margin:26px 6%}
+h2{font-size:29px;color:#944321}
+article{border-top:1px solid #dcd5c6;padding:14px 0}
+h3{margin:0 0 5px;font-size:18px}
+p{margin:0;color:#364740}
+b{color:#92401d;white-space:nowrap}
+em{display:inline-block;background:#d8ebd9;padding:2px 8px;font:600 13px system-ui;border-radius:12px}
+summary{cursor:pointer;padding:12px 0;color:#246352}
+img{width:100%;border-radius:8px}
+nav{position:fixed;bottom:0;width:100%;max-width:780px;padding-bottom:calc(7px + env(safe-area-inset-bottom));font-size:25px}
+#sections{font:600 15px system-ui}
+dialog{background:#fcf8ee;border:0;border-radius:16px;width:min(92%,460px);color:inherit;max-height:85dvh;padding:0 20px 16px}
+dialog::backdrop{background:#001812aa}
+.top{position:sticky;top:0;background:#fcf8ee;padding:8px 0;font:26px Georgia}
+#list a{display:block;text-decoration:none;padding:12px 0;border-top:1px solid #ddd7ca}
+[aria-current=true]{font-weight:bold;color:#97431b}
+footer{font-size:14px}
+@media(min-width:781px){body{box-shadow:0 0 70px #44341d21}html{background:#eee9dd}}
